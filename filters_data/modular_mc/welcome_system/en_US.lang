@@ -1,0 +1,3 @@
+{ts:
+return `@namespace.welcome_message=§2[!] [PROJECT] Add-On §3[${version}]§r is installed!`;
+:}

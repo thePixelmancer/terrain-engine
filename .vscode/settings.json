@@ -1,0 +1,110 @@
+{
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "git.ignoreLimitWarning": true,
+  "editor.formatOnSave": true,
+  "search.exclude": {
+    "**/.git": true,
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/lib": true
+  },
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true
+  },
+  "cSpell.words": ["gametest", "gametests", "mcaddon"],
+  "editor.tabSize": 2,
+  "eslint.useFlatConfig": true,
+  "todohighlight.keywords": [
+    {
+      "text": "TODO",
+      "overviewRulerColor": "#926aeb",
+      "color": "rgba(255, 255, 255,1.0)",
+      "backgroundColor": "#926aeb"
+    },
+    {
+      "text": "@namespace",
+      "color": "rgba(212, 103, 219,0.9)",
+      "backgroundColor": "rgba(0,0,0,0)"
+    },
+    {
+      "text": "@team",
+      "color": "rgba(212, 103, 219,0.9)",
+      "backgroundColor": "rgba(0,0,0,0)"
+    },
+    {
+      "text": "@proj",
+      "color": "rgba(212, 103, 219,0.9)",
+      "backgroundColor": "rgba(0,0,0,0)"
+    }
+  ],
+  "material-icon-theme.files.associations": {
+    "*.block.json": "3d",
+    "*.particle.json": "mojo",
+    "blocks.json": "restql",
+    "sounds.json": "lilypond",
+    "_map.ts": "settings",
+    "*.behavior.json": "godot",
+    "scope.json": "less",
+    "_scope.json": "less",
+    "config.json": "settings",
+    "auto_map.json": "font",
+    "*.feature.json": "dune",
+    "*.multifeature.json": "red",
+    "*.multifeature.yaml": "red",
+    "*.feature_rule.json": "pinejs",
+    "_map.py": "merlin",
+    "*.bp.json": "godot",
+    "*.item.json": "coffee",
+    "item_texture.json": "palette",
+    "terrain_texture.json": "palette",
+    "*.item.rp.json": "java",
+    "player.json": "pascal",
+    "player.behavior.json": "pascal",
+    "*.entity.json": "godot-assets",
+    "player.entity.json": "pascal",
+    "player.animation_controllers.json": "pascal",
+    "*.geo.json": "taskfile",
+    "*.loot.json": "parcel",
+    "*.gear.json": "parcel",
+    "manifest.json": "purescript",
+    "*.rc.json": "roblox",
+    "*.render_controllers.json": "roblox",
+    "*.material": "shader",
+    "*.animation.json": "pipeline",
+    "*.animations.json": "pipeline",
+    "*.rp_anim.json": "playwright",
+    "*.bp_anim.json": "pipeline",
+    "*.animation_controller.json": "tree",
+    "*.animation_controllers.json": "tree",
+    "*.ac.json": "tree",
+    "*.bp_ac.json": "tree",
+    "*.rp_ac.json": "tree",
+    "tick.json": "posthtml",
+    "*spawnrule.json": "dune",
+    "*.recipe.json": "cake",
+    "*.attachable.json": "stryker",
+    "*.att.json": "stryker"
+  },
+  "json.schemaDownload.trustedDomains": {
+    "https://raw.githubusercontent.com": true
+  },
+  "json.schemas": [
+    {
+      "fileMatch": ["*.multifeature.json"],
+      "url": "../filters_data/multifeature/multifeature.schema.json"
+    }
+  ]
+}

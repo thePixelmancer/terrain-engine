@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "typedoc": "^0.28.18"
+  },
+  "dependencies": {
+    "@minecraft/server": "^2.11.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "imports": {
+    "@utils/": "./filters_data/modular_mc/_libraries/utils/",
+    "@EasyMenu": "./filters_data/modular_mc/_libraries/EasyMenu.ts",
+    "@StateMachine": "./filters_data/modular_mc/_libraries/StateMachine.ts"
+  }
+}

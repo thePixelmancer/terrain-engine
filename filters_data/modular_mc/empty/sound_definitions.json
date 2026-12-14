@@ -1,0 +1,12 @@
+{
+  "sound_definitions": {
+    "@namespace.empty": {
+      "category": "block",
+      "sounds": ["sounds/@team/@proj/empty"]
+    },
+    "@namespace.silence": {
+      "category": "block",
+      "sounds": ["sounds/@team/@proj/empty"]
+    }
+  }
+}

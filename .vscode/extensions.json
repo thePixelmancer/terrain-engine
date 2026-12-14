@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "blockceptionltd.blockceptionvscodeminecraftbedrockdevelopmentextension",
+    "mojang-studios.minecraft-debugger",
+    "bedrockoss.regolith",
+    "denoland.vscode-deno",
+    "esbenp.prettier-vscode",
+    "pixelmancer.modular-mc-syntax",
+    "wayou.vscode-todo-highlight"
+  ]
+}

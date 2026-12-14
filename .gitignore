@@ -1,0 +1,8 @@
+world_icon.jpeg
+behavior_packs/
+resource_packs/
+node_modules/
+/.regolith
+build/Content
+/.modular_mc
+*.mcaddon
