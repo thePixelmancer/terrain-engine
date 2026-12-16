@@ -1,0 +1,15 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:conditional_list": {
+    "description": {
+      "identifier": "@namespace:@namespace_column_gate.feature"
+    },
+    "conditional_features": [
+      {
+        "places_feature": "@namespace:@namespace_scatter_column.feature",
+        "condition": "v.frequency = 0.002; v.cutoff = 0.25; v.height_scale = 64; v.bottom_stretch = 2; v.mirror_y = 128; v.warp_frequency = 0.0008; v.warp_offset = 100; v.warp_amplitude = 20; v.n = (q.noise(v.originx * v.frequency, v.originz * v.frequency) + q.noise(v.originx * v.frequency * 2, v.originz * v.frequency * 2) * 0.5 + q.noise(v.originx * v.frequency * 4, v.originz * v.frequency * 4) * 0.25) / 1.75; v.height = (v.n - v.cutoff) * v.height_scale; v.warp = q.noise(v.originx * v.warp_frequency + v.warp_offset, v.originz * v.warp_frequency + v.warp_offset) * v.warp_amplitude; v.center = v.mirror_y + v.warp; v.top = v.center + v.height; v.bottom = v.center - v.height * v.bottom_stretch; return v.n > v.cutoff;"
+      }
+    ],
+    "early_out_scheme": "condition_success"
+  }
+}

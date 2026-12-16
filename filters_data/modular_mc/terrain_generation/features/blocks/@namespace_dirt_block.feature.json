@@ -1,0 +1,11 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:single_block_feature": {
+    "description": {
+      "identifier": "@namespace:@namespace_dirt_block.feature"
+    },
+    "places_block": "minecraft:dirt",
+    "enforce_placement_rules": false,
+    "enforce_survivability_rules": false
+  }
+}

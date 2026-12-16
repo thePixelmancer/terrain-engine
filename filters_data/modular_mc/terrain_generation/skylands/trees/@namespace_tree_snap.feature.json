@@ -1,0 +1,14 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:snap_to_surface_feature": {
+    "description": {
+      "identifier": "@namespace:@namespace_tree_snap.feature"
+    },
+    "allow_air_placement": true,
+    "allowed_surface_blocks": ["minecraft:grass_block"],
+    "feature_to_snap": "@namespace:@namespace_tree_select.feature",
+    "surface": "floor",
+    "search_range": 90,
+    "embed_in_surface": false
+  }
+}

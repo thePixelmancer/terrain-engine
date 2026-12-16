@@ -1,0 +1,21 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "@namespace:@namespace_column.feature"
+    },
+    "places_feature": "@namespace:@namespace_block_selection.feature",
+    "distribution": {
+      "coordinate_eval_order": "yxz",
+      "scatter_chance": 100,
+      "iterations": "::TERRAIN.settings.extent[1] - TERRAIN.settings.extent[0] + 1",
+      "y": {
+        "distribution": "fixed_grid",
+        "extent": "::TERRAIN.settings.extent",
+        "step_size": 1
+      },
+      "x": 0,
+      "z": 0
+    }
+  }
+}

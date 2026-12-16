@@ -1,0 +1,18 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "@namespace:@namespace_meteor_chunk_scatter.feature"
+    },
+    "places_feature": "@namespace:@namespace_meteor_scatter_column.feature",
+    "project_input_to_floor": false,
+    "distribution": {
+      "coordinate_eval_order": "yxz",
+      "scatter_chance": 100,
+      "iterations": 256,
+      "y": -64,
+      "x": { "distribution": "fixed_grid", "extent": [0, 15] },
+      "z": { "distribution": "fixed_grid", "extent": [0, 15] }
+    }
+  }
+}

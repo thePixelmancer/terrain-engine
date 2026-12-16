@@ -1,0 +1,15 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:conditional_list": {
+    "description": {
+      "identifier": "@namespace:@namespace_column_gate.feature"
+    },
+    "conditional_features": [
+      {
+        "places_feature": "@namespace:@namespace_column.feature",
+        "condition": "::TERRAIN.column"
+      }
+    ],
+    "early_out_scheme": "condition_success"
+  }
+}

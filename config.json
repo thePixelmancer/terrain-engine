@@ -1,136 +1,129 @@
 {
-	"$schema": "https://raw.githubusercontent.com/Bedrock-OSS/regolith-schemas/main/config/v1.7.json",
-	"author": "Tsunami Studios",
-	"name": "template",
-	"packs": {
-		"behaviorPack": "./packs/BP",
-		"resourcePack": "./packs/RP"
-	},
-	"regolith": {
-		"dataPath": "./filters_data",
-		"filterDefinitions": {
-			"addon_docs": {
-				"url": "github.com/thePixelmancer/regolith-filters",
-				"version": "0.0.2"
-			},
-			"json_cleaner": {
-				"url": "github.com/Bedrock-OSS/regolith-filters",
-				"version": "3.0.0"
-			},
-			"modular_mc": {
-				"url": "github.com/Nusiq/regolith-filters",
-				"version": "1.3.0"
-			},
-			"name_ninja": {
-				"url": "github.com/Bedrock-OSS/regolith-filters",
-				"version": "1.3.1"
-			},
-			"pack_anything": {
-				"url": "github.com/Nusiq/regolith-filters",
-				"version": "1.3.0"
-			},
-			"replacements": {
-				"url": "github.com/thePixelmancer/regolith-filters",
-				"version": "1.3.1"
-			},
-			"shapescape_content_guide_generator": {
-				"url": "github.com/ShapescapeMC/Shapescape-Content-Guide-Generator",
-				"version": "1.1.1"
-			},
-			"texture_list": {
-				"url": "github.com/Bedrock-OSS/regolith-filters",
-				"version": "1.1.3"
-			}
-		},
-		"formatVersion": "1.7.0",
-		"profiles": {
-			"default": {
-				"export": {
-					"bpPath": "./behavior_packs/BP",
-					"readOnly": false,
-					"rpPath": "./resource_packs/RP",
-					"target": "exact"
-				},
-				"filters": [
-					{
-						"filter": "modular_mc",
-						"settings": {
-							"esbuild": {
-								"buildPath": ".modular_mc/main.js",
-								"settings": {
-									"external": [
-										"@minecraft/server",
-										"@minecraft/server-ui"
-									],
-									"outfile": "BP/scripts/@team/@proj/main.js",
-									"sourcemap": true
-								}
-							}
-						}
-					},
-					{
-						"filter": "replacements",
-						"settings": {
-							"rename_files": true,
-							"rename_folders": true,
-							"replace": {
-								"@namespace": "tsu_proj",
-								"@proj": "proj",
-								"@team": "tsu"
-							},
-							"replace_in_files": true
-						}
-					}
-				]
-			},
-			"dev": {
-				"export": {
-					"build": "standard",
-					"target": "development"
-				},
-				"filters": [
-					{
-						"profile": "default"
-					}
-				]
-			},
-			"release": {
-				"export": {
-					"bpPath": "./build/Content/behavior_packs/0",
-					"readOnly": false,
-					"rpPath": "./build/Content/resource_packs/0",
-					"target": "exact"
-				},
-				"filters": [
-					{
-						"profile": "default"
-					},
-					{
-						"filter": "texture_list"
-					},
-					{
-						"filter": "addon_docs",
-						"settings": {
-							"outputDir": "./build/docs",
-							"templateDir": "./data/addon_docs/template"
-						}
-					},
-					{
-						"filter": "json_cleaner"
-					},
-					{
-						"filter": "pack_anything",
-						"settings": {
-							"output": "`f'Name.Add-On.{git_describe}.mcaddon'`",
-							"pathmap": {
-								"BP": "bp",
-								"PROJECT:worlds/release-world": ".",
-								"RP": "rp"
-							}
-						}
-					}
-				]
-			}
-		}
-	}
+  "$schema": "https://raw.githubusercontent.com/Bedrock-OSS/regolith-schemas/main/config/v1.7.json",
+  "author": "Tsunami Studios",
+  "name": "terrain-engine",
+  "packs": {
+    "behaviorPack": "./packs/BP",
+    "resourcePack": "./packs/RP"
+  },
+  "regolith": {
+    "dataPath": "./filters_data",
+    "filterDefinitions": {
+      "addon_docs": {
+        "url": "github.com/thePixelmancer/regolith-filters",
+        "version": "0.0.2"
+      },
+      "json_cleaner": {
+        "url": "github.com/Bedrock-OSS/regolith-filters",
+        "version": "3.0.0"
+      },
+      "modular_mc": {
+        "url": "github.com/Nusiq/regolith-filters",
+        "version": "1.3.0"
+      },
+      "name_ninja": {
+        "url": "github.com/Bedrock-OSS/regolith-filters",
+        "version": "1.3.1"
+      },
+      "pack_anything": {
+        "url": "github.com/Nusiq/regolith-filters",
+        "version": "1.3.0"
+      },
+      "replacements": {
+        "url": "github.com/thePixelmancer/regolith-filters",
+        "version": "1.3.1"
+      },
+      "texture_list": {
+        "url": "github.com/Bedrock-OSS/regolith-filters",
+        "version": "1.1.3"
+      }
+    },
+    "formatVersion": "1.7.0",
+    "profiles": {
+      "default": {
+        "export": {
+          "bpPath": "./behavior_packs/BP",
+          "readOnly": false,
+          "rpPath": "./resource_packs/RP",
+          "target": "exact"
+        },
+        "filters": [
+          {
+            "filter": "modular_mc",
+            "settings": {
+              "esbuild": {
+                "buildPath": ".modular_mc/main.js",
+                "settings": {
+                  "external": ["@minecraft/server", "@minecraft/server-ui"],
+                  "outfile": "BP/scripts/@team/@proj/main.js",
+                  "sourcemap": true
+                }
+              }
+            }
+          },
+          {
+            "filter": "replacements",
+            "settings": {
+              "rename_files": true,
+              "rename_folders": true,
+              "replace": {
+                "@namespace": "pix_terra",
+                "@proj": "terra",
+                "@team": "pix"
+              },
+              "replace_in_files": true
+            }
+          }
+        ]
+      },
+      "dev": {
+        "export": {
+          "build": "preview",
+          "target": "development"
+        },
+        "filters": [
+          {
+            "profile": "default"
+          }
+        ]
+      },
+      "release": {
+        "export": {
+          "bpPath": "./build/Content/behavior_packs/0",
+          "readOnly": false,
+          "rpPath": "./build/Content/resource_packs/0",
+          "target": "exact"
+        },
+        "filters": [
+          {
+            "profile": "default"
+          },
+          {
+            "filter": "texture_list"
+          },
+          {
+            "filter": "addon_docs",
+            "settings": {
+              "outputDir": "./build/docs",
+              "templateDir": "./data/addon_docs/template"
+            }
+          },
+          {
+            "filter": "json_cleaner"
+          },
+          {
+            "filter": "pack_anything",
+            "settings": {
+              "output": "`f'Terrain-Engine.Add-On.{git_describe}.mcaddon'`",
+              "pathmap": {
+                "BP": "bp",
+                "PROJECT:worlds/release-world": ".",
+                "RP": "rp"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
 }

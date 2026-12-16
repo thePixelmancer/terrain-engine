@@ -1,0 +1,19 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:conditional_list": {
+    "description": {
+      "identifier": "@namespace:@namespace_block_conditional.feature"
+    },
+    "conditional_features": [
+      {
+        "places_feature": "@namespace:@namespace_grass_block.feature",
+        "condition": "v.originy <= v.top && v.originy > v.top - 1 && v.originy >= v.bottom"
+      },
+      {
+        "places_feature": "@namespace:@namespace_stone_block.feature",
+        "condition": "v.originy <= v.top && v.originy >= v.bottom"
+      }
+    ],
+    "early_out_scheme": "condition_success"
+  }
+}

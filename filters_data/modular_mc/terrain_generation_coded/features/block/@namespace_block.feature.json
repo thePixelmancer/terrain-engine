@@ -1,0 +1,11 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:single_block_feature": {
+    "description": {
+      "identifier": "::`@namespace:@namespace_${BLOCK.id}_block.feature`"
+    },
+    "places_block": "::BLOCK.name",
+    "enforce_placement_rules": false,
+    "enforce_survivability_rules": false
+  }
+}

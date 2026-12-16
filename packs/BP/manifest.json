@@ -3,33 +3,33 @@
   "header": {
     "description": "pack.description",
     "name": "pack.name",
-    "uuid": "b8a1c2d3-e4f5-4789-8bcd-ef1234567890", //TODO: Change this to a unique UUID
+    "uuid": "5ccf4dcb-8884-4f91-987f-b5f37fd9eb30",
     "version": [1, 0, 0],
     "min_engine_version": [1, 21, 120]
   },
   "modules": [
     {
       "type": "data",
-      "uuid": "c9b2d3e4-f5a6-4789-9cde-f23456789012", //TODO: Change this to a unique UUID
+      "uuid": "08324dad-a6b2-421d-ba1c-481a7d22ae9b",
       "version": [1, 0, 0]
     },
     {
       "description": "Script resources",
       "language": "javascript",
       "type": "script",
-      "uuid": "d0c3e4f5-a6b7-4901-acde-345678901234", //TODO: Change this to a unique UUID
+      "uuid": "34b023e2-f8da-435c-97ef-3917a5af12bc",
       "version": [1, 0, 0],
       "entry": "scripts/@team/@proj/main.js"
     }
   ],
   "dependencies": [
     {
-      "uuid": "a9b0c1d2-e3f4-4678-9abc-def012345678", //TODO: Change this to the UUID of the resource pack
+      "uuid": "8cc41841-b6f1-4367-81ee-941ae3301fb5",
       "version": [1, 0, 0]
     },
     {
       "module_name": "@minecraft/server",
-      "version": "2.11.0"
+      "version": "2.14.0-beta"
     },
     {
       "module_name": "@minecraft/server-ui",

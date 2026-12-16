@@ -1,0 +1,17 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "@namespace:@namespace_tree_scatter.feature"
+    },
+    "places_feature": "@namespace:@namespace_tree_snap.feature",
+    "project_input_to_floor": false,
+    "distribution": {
+      "scatter_chance": 100,
+      "iterations": 6,
+      "y": 197,
+      "x": { "distribution": "uniform", "extent": [2, 13] },
+      "z": { "distribution": "uniform", "extent": [2, 13] }
+    }
+  }
+}

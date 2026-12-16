@@ -1,0 +1,18 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "@namespace:@namespace_scatter_column.feature"
+    },
+    "places_feature": "@namespace:@namespace_conditional.feature",
+    "project_input_to_floor": false,
+    "distribution": {
+      "coordinate_eval_order": "yxz",
+      "scatter_chance": 100,
+      "iterations": 185,
+      "y": { "distribution": "fixed_grid", "extent": [0, 184], "step_size": 1 },
+      "x": 0,
+      "z": 0
+    }
+  }
+}

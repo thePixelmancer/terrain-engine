@@ -1,0 +1,13 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "@namespace:@namespace_tree_select.feature"
+    },
+    "features": [
+      ["minecraft:oak_tree_feature", 6],
+      ["minecraft:birch_tree_feature", 2],
+      ["minecraft:fancy_oak_tree_feature", 1]
+    ]
+  }
+}

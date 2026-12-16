@@ -1,0 +1,19 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:conditional_list": {
+    "description": {
+      "identifier": "@namespace:@namespace_meteor_conditional.feature"
+    },
+    "conditional_features": [
+      {
+        "places_feature": "@namespace:@namespace_stone_block.feature",
+        "condition": "v.cell_size = 64; v.min_radius = 4; v.max_radius = 32; v.size_bias = 12; v.fill = 0.5; v.roughness = 0.35; v.lumps = 1; v.seed = 0; v.x = v.originx / v.cell_size; v.y = v.originy / v.cell_size; v.z = v.originz / v.cell_size; v.cx = math.floor(v.x); v.cy = math.floor(v.y); v.cz = math.floor(v.z); v.h = math.sin(v.cx * 127.1 + v.cy * 311.7 + v.cz * 74.7 + v.seed + 11) * 43758.5453; v.r1 = v.h - math.floor(v.h); v.h = math.sin(v.cx * 269.5 + v.cy * 183.3 + v.cz * 246.1 + v.seed + 23) * 43758.5453; v.r2 = v.h - math.floor(v.h); v.h = math.sin(v.cx * 113.5 + v.cy * 271.9 + v.cz * 124.6 + v.seed + 37) * 43758.5453; v.r3 = v.h - math.floor(v.h); v.h = math.sin(v.cx * 419.2 + v.cy * 371.9 + v.cz * 168.2 + v.seed + 53) * 43758.5453; v.r4 = v.h - math.floor(v.h); v.h = math.sin(v.cx * 209.7 + v.cy * 97.3 + v.cz * 351.4 + v.seed + 71) * 43758.5453; v.r5 = v.h - math.floor(v.h); v.rad = v.min_radius + math.pow(v.r4, v.size_bias) * (v.max_radius - v.min_radius); v.rad = math.min(v.rad / v.cell_size, 0.5 / (1 + v.roughness)); v.margin = v.rad * (1 + v.roughness); v.dx = v.x - v.cx - (v.margin + v.r1 * (1 - 2 * v.margin)); v.dy = v.y - v.cy - (v.margin + v.r2 * (1 - 2 * v.margin)); v.dz = v.z - v.cz - (v.margin + v.r3 * (1 - 2 * v.margin)); v.f = v.lumps / v.rad; v.px = v.dx + q.noise(v.dy * v.f + v.r1 * 100, v.dz * v.f) * v.roughness * v.rad; v.py = v.dy + q.noise(v.dz * v.f + v.r2 * 100, v.dx * v.f) * v.roughness * v.rad; v.pz = v.dz + q.noise(v.dx * v.f + v.r3 * 100, v.dy * v.f) * v.roughness * v.rad; return 0;"
+      },
+      {
+        "places_feature": "@namespace:@namespace_stone_block.feature",
+        "condition": "v.r5 < v.fill && v.px * v.px + v.py * v.py + v.pz * v.pz < v.rad * v.rad"
+      }
+    ],
+    "early_out_scheme": "condition_success"
+  }
+}

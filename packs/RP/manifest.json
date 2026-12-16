@@ -3,7 +3,7 @@
   "header": {
     "description": "pack.description",
     "name": "pack.name",
-    "uuid": "a9b0c1d2-e3f4-4678-9abc-def012345678", //TODO: Change this to a unique UUID
+    "uuid": "8cc41841-b6f1-4367-81ee-941ae3301fb5",
     "pack_scope": "world",
     "version": [1, 0, 0],
     "min_engine_version": [1, 21, 120]
@@ -11,13 +11,13 @@
   "modules": [
     {
       "type": "resources",
-      "uuid": "e8f9a0b1-c2d3-4567-890a-bcdef0123456", //TODO: Change this to a unique UUID
+      "uuid": "3c63c51e-5ff9-4a71-bed6-984e7a84ea60",
       "version": [1, 0, 0]
     }
   ],
   "dependencies": [
     {
-      "uuid": "b8a1c2d3-e4f5-4789-8bcd-ef1234567890", //TODO: Change this to the UUID of the behavior pack
+      "uuid": "5ccf4dcb-8884-4f91-987f-b5f37fd9eb30",
       "version": [1, 0, 0]
     }
   ],

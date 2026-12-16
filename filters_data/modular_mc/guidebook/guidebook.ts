@@ -13,6 +13,36 @@ function createGuidebook(player: Player) {
         content: [
           `Welcome to the guidebook, §e${player.name}§r.`,
           "---",
+          {
+            type: "button",
+            label: "Travel to Astral",
+            link: "exit",
+            onClick: (player) => {
+              player.teleport(
+                {
+                  x: player.location.x,
+                  y: 200,
+                  z: player.location.z,
+                },
+                { forceProvidedPositionOnDimensionChange: true, dimension: world.getDimension("@namespace:astral") }
+              );
+            },
+          },
+          {
+            type: "button",
+            label: "Travel to Meteor",
+            link: "exit",
+            onClick: (player) => {
+              player.teleport(
+                {
+                  x: player.location.x,
+                  y: 200,
+                  z: player.location.z,
+                },
+                { forceProvidedPositionOnDimensionChange: true, dimension: world.getDimension("@namespace:meteor") }
+              );
+            },
+          },
           "[](gettingStarted)",
           "[](about)",
           "[](help)",

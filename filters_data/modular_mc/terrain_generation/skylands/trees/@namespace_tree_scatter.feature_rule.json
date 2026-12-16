@@ -1,0 +1,22 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "@namespace:@namespace_tree_scatter.feature_rule",
+      "places_feature": "@namespace:@namespace_tree_scatter.feature"
+    },
+    "conditions": {
+      "placement_pass": "surface_pass",
+      "minecraft:biome_filter": {
+        "test": "has_biome_tag",
+        "value": "ocean"
+      }
+    },
+    "distribution": {
+      "iterations": 0,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  }
+}
